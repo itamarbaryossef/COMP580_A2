@@ -5,3 +5,8 @@ __pycache__/
 assignment2/datasets/*-d[0-9][0-9]/
 assignment2/datasets/*-h[0-9]*/
 Spartacus-main/
+
+# per-task agent transcripts are large and regenerable; rows + summaries are kept
+results/*/transcripts/
+
+.venv/
