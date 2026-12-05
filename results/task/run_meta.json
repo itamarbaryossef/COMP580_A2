@@ -1,0 +1,39 @@
+[
+  {
+    "started": "2026-12-05T14:13:55",
+    "config": "task",
+    "datasets": [
+      "tickets",
+      "bugs",
+      "citations",
+      "configs",
+      "hosts",
+      "code",
+      "revisions",
+      "threads"
+    ],
+    "limit": null,
+    "workers": 8,
+    "threshold": null,
+    "model": "gemini-3.5-flash-lite",
+    "max_turns": 40,
+    "prompt": "Follow the instructions in INSTRUCTIONS.md to complete the request in task.json, and write your answer to answer.json.",
+    "spartacus": "0.5.0",
+    "python": "3.14.5"
+  },
+  {
+    "started": "2026-12-05T14:25:27",
+    "config": "task",
+    "datasets": [
+      "bugs"
+    ],
+    "limit": null,
+    "workers": 4,
+    "threshold": null,
+    "model": "gemini-3.5-flash-lite",
+    "max_turns": 40,
+    "prompt": "Follow the instructions in INSTRUCTIONS.md to complete the request in task.json, and write your answer to answer.json.",
+    "spartacus": "0.5.0",
+    "python": "3.14.5"
+  }
+]

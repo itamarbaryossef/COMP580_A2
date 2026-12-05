@@ -1,0 +1,81 @@
+{
+  "pairs": 11117,
+  "mean_abs_error": 0.0091,
+  "max_abs_error": 0.1215,
+  "fraction_within_3_sigma": 0.9969,
+  "ms_per_signature_mean": 0.877,
+  "ms_per_signature_max": 1.587,
+  "deterministic_across_processes": true,
+  "lsh_bins": [
+    {
+      "bin": "0.0-0.1",
+      "pairs": 9816,
+      "candidate_rate": 0.0,
+      "theory_at_mid": 0.0,
+      "mean_abs_error": 0.007
+    },
+    {
+      "bin": "0.1-0.2",
+      "pairs": 708,
+      "candidate_rate": 0.016,
+      "theory_at_mid": 0.016,
+      "mean_abs_error": 0.024
+    },
+    {
+      "bin": "0.2-0.3",
+      "pairs": 237,
+      "candidate_rate": 0.093,
+      "theory_at_mid": 0.118,
+      "mean_abs_error": 0.0277
+    },
+    {
+      "bin": "0.3-0.4",
+      "pairs": 92,
+      "candidate_rate": 0.337,
+      "theory_at_mid": 0.384,
+      "mean_abs_error": 0.0288
+    },
+    {
+      "bin": "0.4-0.5",
+      "pairs": 51,
+      "candidate_rate": 0.608,
+      "theory_at_mid": 0.738,
+      "mean_abs_error": 0.0438
+    },
+    {
+      "bin": "0.5-0.6",
+      "pairs": 52,
+      "candidate_rate": 0.904,
+      "theory_at_mid": 0.954,
+      "mean_abs_error": 0.0362
+    },
+    {
+      "bin": "0.6-0.7",
+      "pairs": 26,
+      "candidate_rate": 1.0,
+      "theory_at_mid": 0.998,
+      "mean_abs_error": 0.0349
+    },
+    {
+      "bin": "0.7-0.8",
+      "pairs": 28,
+      "candidate_rate": 1.0,
+      "theory_at_mid": 1.0,
+      "mean_abs_error": 0.0228
+    },
+    {
+      "bin": "0.8-0.9",
+      "pairs": 23,
+      "candidate_rate": 1.0,
+      "theory_at_mid": 1.0,
+      "mean_abs_error": 0.0179
+    },
+    {
+      "bin": "0.9-1.0",
+      "pairs": 86,
+      "candidate_rate": 1.0,
+      "theory_at_mid": 1.0,
+      "mean_abs_error": 0.0025
+    }
+  ]
+}
