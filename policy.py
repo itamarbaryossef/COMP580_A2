@@ -19,6 +19,11 @@ The runner, for every incoming task of a dataset:
 
     python3 policy.py --datasets all8 --task-reuse off --content-reuse off   # baseline
     python3 policy.py --datasets all8 --task-reuse on  --workers 8          # task-level reuse
+    python3 policy.py --datasets all8 --content-reuse on                     # content-level reuse
+    python3 policy.py --datasets all8 --task-reuse on --content-reuse on --workers 8   # both
+
+Content-level reuse lives in content.py: the agent's read_file / grep / bash are replaced by
+wrappers (Harness(extra_tools=...)) whose near-duplicate outputs are folded into diffs.
 """
 
 import argparse
@@ -38,6 +43,7 @@ import time
 
 from spartacus import Harness, config
 
+import content
 from assignment2.datasets import common
 from minhash import LSHIndex, MinHasher
 
@@ -284,14 +290,15 @@ def grade_answer(grade, tid, answer):
 
 # --------------------------------------------------------------------------- one task
 
-def solve_task(dataset, dataset_dir, task_path, task, grade, work_root, transcript_dir, policy=None):
+def solve_task(dataset, dataset_dir, task_path, task, grade, work_root, transcript_dir, policy=None,
+               content_reuse=False):
     """Run one task end to end (reuse or agent, then verify) and return its metrics row."""
     workdir = os.path.join(work_root, dataset, task["tid"])
     make_workdir(dataset_dir, task_path, task, workdir)
 
     meter = Meter()
     start = time.perf_counter()
-    reused, info, error = None, {}, None
+    reused, info, error, folding = None, {}, None, None
     if policy is not None:
         reused, info = policy.lookup(task)
     lookup_s = time.perf_counter() - start
@@ -300,13 +307,16 @@ def solve_task(dataset, dataset_dir, task_path, task, grade, work_root, transcri
         with open(os.path.join(workdir, "answer.json"), "w", encoding="utf-8") as handle:
             json.dump(reused, handle)
     else:
-        agent = Harness(workdir, model=MODEL, on_event=meter, extra_tools=None,
+        cache = content.ContentReuse() if content_reuse else None
+        tools = content.content_tools(workdir, cache) if cache else None
+        agent = Harness(workdir, model=MODEL, on_event=meter, extra_tools=tools,
                         enable_subagents=False, max_turns=MAX_TURNS, persist=False)
         try:
             agent.run(PROMPT)
         except Exception as exc:  # API failure etc.: record it, grade whatever is on disk
             error = "%s: %s" % (type(exc).__name__, exc)
         _save_transcript(agent.messages, os.path.join(transcript_dir, task["tid"] + ".jsonl"))
+        folding = cache.stats if cache else None
     wall = time.perf_counter() - start
 
     answer = read_answer(workdir)
@@ -323,9 +333,20 @@ def solve_task(dataset, dataset_dir, task_path, task, grade, work_root, transcri
         "input_tokens": meter.input_tokens, "output_tokens": meter.output_tokens,
         "tool_output_chars": meter.tool_output_chars,
         "wall_s": round(wall + index_s, 3), "model_time_s": round(meter.model_time, 3),
-        "tool_time_s": round(meter.tool_time, 3), "overhead_s": round(lookup_s + index_s, 4),
+        "tool_time_s": round(meter.tool_time, 3),
+        "overhead_s": round(lookup_s + index_s + (folding["seconds"] if folding else 0.0), 4),
         "turn_limit_hit": meter.requests > MAX_TURNS, "error": error, **info,
+        **(_content_fields(folding) if content_reuse else {}),
     }
+
+
+def _content_fields(stats):
+    """Folding statistics for the row; a task answered by task-level reuse folded nothing."""
+    stats = stats or dict.fromkeys(content.ContentReuse().stats, 0)
+    return {"content_outputs": stats["outputs"], "content_folds_exact": stats["folds_exact"],
+            "content_folds_near": stats["folds_near"], "content_rejected": stats["rejected"],
+            "tool_chars_original": stats["chars_original"], "tool_chars_emitted": stats["chars_emitted"],
+            "content_s": round(stats["seconds"], 4)}
 
 
 def _save_transcript(messages, path):
@@ -377,13 +398,16 @@ def run_dataset(dataset, args, out_dir):
         _write_index_meta(out_dir, dataset, policy)
 
     def one(pair):
-        row = solve_task(dataset, dataset_dir, pair[0], pair[1], grade, work_root, transcript_dir, policy)
+        row = solve_task(dataset, dataset_dir, pair[0], pair[1], grade, work_root, transcript_dir,
+                         policy, args.content_reuse == "on")
         append_row(rows_path, row)
-        print("  %s %-9s %s %s req=%d tools=%d in_tok=%d %.1fs%s" % (
-            dataset, row["tid"], "PASS" if row["pass"] else "FAIL",
-            "REUSE(%s %.2f)" % (row["matched_id"], row["match_sim"]) if row["reused"] else "agent",
-            row["requests"], row["tool_calls"], row["input_tokens"], row["wall_s"],
-            "  ERROR " + row["error"][:80] if row["error"] else ""), flush=True)
+        how = "REUSE(%s %.2f)" % (row["matched_id"], row["match_sim"]) if row["reused"] else "agent"
+        folds = ("  folds=%d+%d" % (row["content_folds_exact"], row["content_folds_near"])
+                 if "content_outputs" in row else "")
+        error = "  ERROR " + row["error"][:80] if row["error"] else ""
+        print("  %s %-9s %s %s req=%d tools=%d in_tok=%d %.1fs%s%s" % (
+            dataset, row["tid"], "PASS" if row["pass"] else "FAIL", how, row["requests"],
+            row["tool_calls"], row["input_tokens"], row["wall_s"], folds, error), flush=True)
 
     if policy is not None:  # reuse depends on earlier tasks' verified answers: strict seq order
         for pair in todo:
@@ -453,8 +477,7 @@ def main(argv=None):
     parser.add_argument("--datasets", nargs="+", default=["all8"],
                         help="dataset names, or 'all8' for %s" % ", ".join(DATASETS8))
     parser.add_argument("--task-reuse", choices=["off", "on"], default="off")
-    parser.add_argument("--content-reuse", choices=["off"], default="off",
-                        help="content-level reuse (not implemented yet)")
+    parser.add_argument("--content-reuse", choices=["off", "on"], default="off")
     parser.add_argument("--threshold", type=float, default=None,
                         help="override the calibrated similarity threshold (default: calibrate)")
     parser.add_argument("--limit", type=int, default=None, help="first N tasks per dataset (by seq)")

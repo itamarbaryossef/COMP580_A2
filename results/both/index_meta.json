@@ -1,0 +1,58 @@
+{
+  "configs": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 60,
+    "index_build_s": 0.1252
+  },
+  "code": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 60,
+    "index_build_s": 0.0408
+  },
+  "bugs": {
+    "threshold": 0.5,
+    "calibrated_threshold": 0.5,
+    "fields_sufficient": false,
+    "history_size": 120,
+    "index_build_s": 0.2039
+  },
+  "revisions": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 60,
+    "index_build_s": 0.0514
+  },
+  "hosts": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 60,
+    "index_build_s": 0.0414
+  },
+  "threads": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 60,
+    "index_build_s": 0.0843
+  },
+  "tickets": {
+    "threshold": 0.62,
+    "calibrated_threshold": 0.62,
+    "fields_sufficient": false,
+    "history_size": 140,
+    "index_build_s": 0.2143
+  },
+  "citations": {
+    "threshold": 0.0,
+    "calibrated_threshold": 0.0,
+    "fields_sufficient": true,
+    "history_size": 140,
+    "index_build_s": 0.2249
+  }
+}

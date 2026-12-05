@@ -1,0 +1,413 @@
+[code] 40 tasks, 0 already done, 40 to run
+[bugs] 60 tasks, 0 already done, 60 to run
+[configs] 40 tasks, 3 already done, 37 to run
+[revisions] 40 tasks, 0 already done, 40 to run
+[hosts] 40 tasks, 0 already done, 40 to run
+[threads] 40 tasks, 0 already done, 40 to run
+[tickets] 70 tasks, 0 already done, 70 to run
+[citations] 70 tasks, 0 already done, 70 to run
+  citations T-6aebce  PASS REUSE(H-ee440d 0.40) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-4885f6  PASS REUSE(T-1344eb 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-c78125  PASS REUSE(H-fb9dfe 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-2c0301  PASS REUSE(H-685b90 0.77) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-3a49c4  PASS REUSE(H-44a55e 0.37) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-d5fe01  PASS agent req=7 tools=6 in_tok=15811 4.0s  folds=0+0
+  code T-1429da  PASS agent req=11 tools=10 in_tok=40670 6.6s  folds=0+0
+  hosts T-f79c5b  PASS agent req=11 tools=10 in_tok=38506 7.0s  folds=0+0
+  bugs T-77ebd3  PASS agent req=12 tools=11 in_tok=49997 8.1s  folds=0+0
+  citations T-aeee29  PASS agent req=11 tools=10 in_tok=32991 8.6s  folds=0+0
+  tickets T-c24ed9  PASS agent req=15 tools=14 in_tok=70047 9.6s  folds=2+0
+  threads T-17d605  PASS agent req=17 tools=16 in_tok=78209 10.6s  folds=0+0
+  revisions T-73df3b  PASS agent req=19 tools=18 in_tok=223616 12.6s  folds=0+7
+  revisions T-eeb8ed  PASS REUSE(H-8a0d7d 0.70) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-cfd279  PASS agent req=9 tools=8 in_tok=20568 5.7s  folds=0+0
+  hosts T-25de18  PASS REUSE(H-8d4acb 0.27) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-90de5f  PASS agent req=9 tools=8 in_tok=148351 6.0s  folds=0+0
+  citations T-3f588b  FAIL agent req=12 tools=11 in_tok=278967 8.3s  folds=0+0
+  tickets T-a1baca  PASS agent req=11 tools=10 in_tok=43362 7.6s  folds=0+0
+  hosts T-9ad237  PASS agent req=9 tools=8 in_tok=69181 6.2s  folds=0+0
+  code T-b372a7  PASS agent req=18 tools=17 in_tok=132897 12.5s  folds=0+0
+  tickets T-53f313  FAIL agent req=7 tools=6 in_tok=20721 4.1s  folds=0+0
+  revisions T-5e8199  FAIL agent req=14 tools=13 in_tok=111842 9.6s  folds=0+0
+  hosts T-bae5fa  PASS agent req=8 tools=7 in_tok=20851 4.5s  folds=0+0
+  hosts T-5376d5  PASS REUSE(T-f79c5b 0.91) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-2a13d0  PASS agent req=8 tools=7 in_tok=61035 4.9s  folds=0+0
+  citations T-52023e  PASS agent req=11 tools=10 in_tok=29730 7.2s  folds=0+0
+  citations T-4620e4  PASS REUSE(H-486444 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-327dd6  FAIL agent req=23 tools=22 in_tok=274567 14.8s  folds=0+0
+  bugs T-8d0531  PASS agent req=15 tools=14 in_tok=422185 12.5s  folds=0+0
+  tickets T-f7c48c  FAIL agent req=9 tools=8 in_tok=113785 5.7s  folds=0+0
+  configs T-602bce  PASS agent req=26 tools=25 in_tok=169772 23.6s  folds=2+3
+  configs T-7032ce  PASS REUSE(H-f59756 0.79) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-60abc6  PASS agent req=8 tools=7 in_tok=20626 4.4s  folds=0+0
+  hosts T-d92c2b  PASS REUSE(H-b16f14 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-17d305  PASS agent req=9 tools=8 in_tok=25491 5.2s  folds=0+0
+  code T-b94ebe  PASS REUSE(T-17d305 0.11) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-986f57  PASS agent req=8 tools=7 in_tok=29364 4.6s  folds=0+0
+  revisions T-e44ab3  PASS agent req=15 tools=14 in_tok=152723 9.1s  folds=0+5
+  tickets T-295009  PASS agent req=10 tools=9 in_tok=47455 5.9s  folds=1+0
+  hosts T-45d76f  PASS agent req=10 tools=9 in_tok=26316 6.1s  folds=0+0
+  hosts T-c19bf7  PASS REUSE(T-cfd279 0.16) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-194848  PASS agent req=15 tools=14 in_tok=59061 9.5s  folds=0+0
+  hosts T-717bc2  PASS agent req=9 tools=8 in_tok=50029 5.3s  folds=0+0
+  threads T-7e289d  PASS agent req=8 tools=7 in_tok=28699 4.6s  folds=0+0
+  code T-168a7a  PASS agent req=17 tools=16 in_tok=99622 10.6s  folds=0+6
+  tickets T-27a7f4  PASS agent req=11 tools=10 in_tok=47041 7.3s  folds=0+0
+  bugs T-67e674  PASS agent req=14 tools=13 in_tok=328331 9.7s  folds=0+0
+  revisions T-64658e  FAIL agent req=18 tools=17 in_tok=186037 11.9s  folds=0+6
+  hosts T-d97997  PASS agent req=8 tools=7 in_tok=21387 4.5s  folds=0+0
+  hosts T-0e0f58  PASS REUSE(H-28609f 0.82) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-c551ee  PASS REUSE(H-219cd0 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-f4c39f  PASS agent req=20 tools=19 in_tok=168055 27.3s  folds=1+0
+  citations T-717be4  PASS REUSE(T-aeee29 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-6e2719  PASS REUSE(H-38b561 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-b1fec3  PASS agent req=17 tools=16 in_tok=82022 15.1s  folds=0+5
+  citations T-d42368  PASS agent req=9 tools=8 in_tok=98187 6.2s  folds=0+0
+  citations T-ef3d05  PASS REUSE(T-4620e4 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-dafefc  PASS REUSE(H-6cddfc 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-807878  PASS agent req=19 tools=18 in_tok=281275 30.5s  folds=0+1
+  configs T-f8c0a6  PASS REUSE(H-fb9dfe 0.23) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-768a1f  PASS agent req=12 tools=11 in_tok=67651 14.9s  folds=0+0
+  hosts T-ee8b1b  PASS REUSE(H-199ee4 0.83) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-157012  PASS REUSE(H-e546cb 0.23) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-f07ff3  PASS REUSE(T-d92c2b 0.76) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-32629a  PASS agent req=20 tools=19 in_tok=155666 19.0s  folds=0+0
+  code T-2f07ad  PASS agent req=8 tools=7 in_tok=23568 4.8s  folds=0+0
+  bugs T-e5023d  FAIL agent req=10 tools=9 in_tok=41527 20.1s  folds=0+0
+  revisions T-b50c5b  PASS agent req=17 tools=16 in_tok=183145 17.9s  folds=0+6
+  tickets T-4d016b  PASS agent req=11 tools=10 in_tok=44532 20.8s  folds=1+0
+  tickets T-c4a890  PASS REUSE(T-27a7f4 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-d4ea63  PASS agent req=8 tools=7 in_tok=18333 4.6s  folds=0+0
+  configs T-bcf9d7  PASS REUSE(H-f59756 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-aac3f1  PASS agent req=11 tools=10 in_tok=36349 7.0s  folds=0+0
+  code T-623e9a  PASS agent req=10 tools=9 in_tok=56598 5.8s  folds=0+0
+  code T-504956  PASS REUSE(H-5821b0 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-67e8ef  PASS REUSE(T-623e9a 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-47d145  PASS REUSE(T-623e9a 0.29) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-186fdd  PASS REUSE(H-29fa1f 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-1cb53c  PASS agent req=8 tools=7 in_tok=110340 5.1s  folds=0+0
+  citations T-27c8ee  PASS agent req=13 tools=12 in_tok=291961 8.8s  folds=1+0
+  bugs T-7fbf8b  PASS agent req=10 tools=9 in_tok=47788 6.1s  folds=0+0
+  bugs T-63ed36  PASS REUSE(H-e7c226 0.72) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-465e19  PASS agent req=8 tools=7 in_tok=24759 4.7s  folds=0+0
+  configs T-60d48f  PASS REUSE(H-6656e6 0.30) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-3f6fc2  PASS agent req=15 tools=14 in_tok=67645 9.2s  folds=0+0
+  revisions T-047a09  PASS agent req=17 tools=16 in_tok=158209 10.1s  folds=0+5
+  tickets T-a4f2cd  FAIL agent req=9 tools=8 in_tok=129655 5.7s  folds=0+0
+  tickets T-17ccf4  PASS REUSE(H-63f6c4 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-1cdd71  FAIL agent req=9 tools=8 in_tok=97255 5.8s  folds=0+0
+  hosts T-36df4f  PASS agent req=10 tools=9 in_tok=30876 6.6s  folds=0+0
+  hosts T-f3006c  PASS REUSE(H-de0b00 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-d76c8c  PASS REUSE(T-9ad237 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-344f1a  PASS agent req=10 tools=9 in_tok=40539 6.2s  folds=0+0
+  bugs T-8a9bff  PASS REUSE(H-f9d6dd 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-045598  PASS REUSE(H-0f8cc4 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-735ebe  PASS agent req=13 tools=12 in_tok=82043 7.9s  folds=0+0
+  revisions T-2e1d53  PASS agent req=9 tools=8 in_tok=67544 5.9s  folds=0+0
+  revisions T-f76e99  PASS REUSE(H-aa20ce 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-dda31a  PASS agent req=9 tools=8 in_tok=21990 5.6s  folds=0+0
+  hosts T-5698b8  PASS REUSE(H-bc55d9 0.72) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-e05098  PASS agent req=16 tools=15 in_tok=177511 11.0s  folds=0+8
+  configs T-beba7b  PASS REUSE(T-465e19 0.29) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-879895  PASS agent req=10 tools=9 in_tok=36185 7.0s  folds=0+0
+  code T-82ed4d  PASS agent req=9 tools=8 in_tok=76223 5.5s  folds=0+0
+  threads T-9b17e6  PASS agent req=17 tools=16 in_tok=79369 11.2s  folds=0+0
+  threads T-b14d5f  PASS REUSE(T-32629a 0.74) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-517a13  PASS agent req=14 tools=13 in_tok=67052 9.5s  folds=2+0
+  hosts T-46ddac  PASS agent req=10 tools=9 in_tok=36514 6.6s  folds=0+0
+  hosts T-c5639a  PASS REUSE(H-6d9b75 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-2eb3dc  PASS REUSE(H-de0b00 0.17) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-fe80c0  PASS REUSE(H-8788f0 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-1b5ab9  PASS agent req=15 tools=14 in_tok=52135 12.8s  folds=0+0
+  configs T-30cdd8  PASS agent req=12 tools=11 in_tok=35791 7.3s  folds=0+0
+  threads T-35a442  PASS agent req=12 tools=11 in_tok=43490 6.9s  folds=0+0
+  code T-b8dc49  PASS agent req=11 tools=10 in_tok=103562 7.0s  folds=0+0
+  revisions T-08fb24  FAIL agent req=17 tools=16 in_tok=161124 10.1s  folds=0+4
+  tickets T-e65487  PASS agent req=14 tools=13 in_tok=62714 9.0s  folds=2+0
+  tickets T-552742  PASS REUSE(T-295009 0.91) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-1b5f82  PASS agent req=8 tools=7 in_tok=20699 4.5s  folds=0+0
+  configs T-719330  PASS agent req=9 tools=8 in_tok=21200 4.9s  folds=0+0
+  code T-b33f7d  PASS agent req=8 tools=7 in_tok=40663 4.6s  folds=0+0
+  code T-596542  PASS REUSE(H-d1fd9c 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-dd28f0  PASS agent req=8 tools=7 in_tok=28262 4.8s  folds=0+0
+  hosts T-ccb59d  PASS agent req=8 tools=7 in_tok=21626 4.7s  folds=0+0
+  threads T-cd7cb3  PASS agent req=15 tools=14 in_tok=65469 9.0s  folds=0+0
+  code T-20b8da  PASS agent req=10 tools=9 in_tok=27260 6.1s  folds=0+0
+  citations T-68ba45  PASS agent req=14 tools=13 in_tok=49167 12.4s  folds=0+0
+  tickets T-bcf21d  FAIL agent req=8 tools=7 in_tok=34373 4.7s  folds=0+0
+  tickets T-ba3d95  PASS REUSE(H-16db84 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-60a009  PASS REUSE(H-f5a5c8 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-ac643b  PASS agent req=22 tools=21 in_tok=684094 14.9s  folds=0+0
+  bugs T-32bd31  PASS REUSE(H-ba7707 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-d4fd9f  PASS agent req=20 tools=19 in_tok=252991 21.9s  folds=0+1
+  configs T-d5fd9a  PASS REUSE(H-a4881a 0.58) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-7fa883  FAIL agent req=22 tools=21 in_tok=144717 27.9s  folds=0+4
+  hosts T-60814c  PASS agent req=10 tools=9 in_tok=82936 21.6s  folds=0+0
+  threads T-55b604  PASS agent req=10 tools=9 in_tok=102607 20.5s  folds=0+0
+  tickets T-45f943  PASS agent req=7 tools=6 in_tok=20690 18.4s  folds=0+0
+  configs T-ae17b2  PASS agent req=9 tools=8 in_tok=26601 5.2s  folds=0+0
+  code T-24ca74  PASS agent req=13 tools=12 in_tok=59022 22.2s  folds=0+0
+  code T-694290  PASS REUSE(H-3c75d3 0.12) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-2a8e03  PASS REUSE(H-cb9c70 0.04) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-40e640  PASS REUSE(H-fa7dbc 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-96a367  FAIL agent req=12 tools=11 in_tok=160925 21.8s  folds=0+0
+  bugs T-3dfe12  PASS REUSE(H-0a54a5 0.78) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-38ccd2  PASS agent req=12 tools=11 in_tok=243701 22.2s  folds=0+0
+  threads T-ffcd5d  PASS agent req=9 tools=8 in_tok=33717 5.1s  folds=0+0
+  configs T-c90444  PASS agent req=7 tools=6 in_tok=15809 3.8s  folds=0+0
+  revisions T-186165  PASS agent req=11 tools=10 in_tok=65693 6.4s  folds=0+0
+  hosts T-994931  PASS agent req=11 tools=10 in_tok=101563 6.6s  folds=0+0
+  hosts T-dc7ecb  PASS REUSE(H-762bbf 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-f72345  PASS agent req=10 tools=9 in_tok=36813 6.3s  folds=0+0
+  code T-a77ba4  PASS agent req=10 tools=9 in_tok=32091 5.8s  folds=0+0
+  configs T-70e53b  PASS agent req=9 tools=8 in_tok=46780 5.2s  folds=0+0
+  configs T-6953a1  PASS REUSE(H-b560b9 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-cfb8d8  PASS agent req=9 tools=8 in_tok=25359 5.0s  folds=0+0
+  tickets T-1fa375  PASS agent req=9 tools=8 in_tok=33612 5.2s  folds=0+0
+  citations T-da8c1e  FAIL agent req=14 tools=13 in_tok=389615 9.4s  folds=1+0
+  threads T-72160c  PASS agent req=16 tools=15 in_tok=153463 10.0s  folds=0+0
+  threads T-066e10  PASS REUSE(H-358860 0.55) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-3dbb29  PASS REUSE(H-18b264 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-5974b5  PASS REUSE(H-ec5d52 0.34) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-2e73ea  PASS REUSE(H-cbc81a 0.81) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-2f6d37  PASS REUSE(T-55b604 0.82) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-0fd77c  PASS agent req=17 tools=16 in_tok=187627 10.4s  folds=0+5
+  hosts T-b9760a  PASS agent req=8 tools=7 in_tok=55799 5.2s  folds=0+0
+  tickets T-4f1c1a  PASS agent req=11 tools=10 in_tok=48420 6.4s  folds=0+0
+  code T-767d34  PASS agent req=15 tools=14 in_tok=90575 10.3s  folds=0+0
+  bugs T-2719d2  PASS agent req=22 tools=21 in_tok=727799 16.6s  folds=0+0
+  threads T-1ce271  PASS agent req=10 tools=9 in_tok=37663 6.0s  folds=0+0
+  hosts T-89e600  PASS agent req=8 tools=7 in_tok=20918 4.8s  folds=0+0
+  configs T-4e3a65  PASS agent req=16 tools=15 in_tok=72080 11.8s  folds=0+1
+  configs T-80df25  PASS REUSE(H-04f2bb 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-8603c5  PASS agent req=11 tools=10 in_tok=107181 6.6s  folds=0+0
+  code T-05709f  PASS REUSE(H-56a90b 0.66) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-9e5b53  PASS agent req=10 tools=9 in_tok=59969 5.7s  folds=0+0
+  threads T-58e59f  PASS REUSE(T-9e5b53 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-ab4ae0  PASS agent req=10 tools=9 in_tok=26018 5.6s  folds=0+0
+  bugs T-1e5bcf  PASS agent req=12 tools=11 in_tok=240618 7.9s  folds=0+0
+  revisions T-1e7db0  PASS agent req=16 tools=15 in_tok=221436 12.0s  folds=0+0
+  tickets T-bbf2cf  PASS agent req=17 tools=16 in_tok=79823 12.0s  folds=1+0
+  code T-000968  PASS agent req=8 tools=7 in_tok=26785 4.4s  folds=0+0
+  configs T-d88207  PASS agent req=18 tools=17 in_tok=79917 10.6s  folds=0+4
+  configs T-59e09a  PASS REUSE(H-4edac8 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-25850c  PASS agent req=27 tools=26 in_tok=160260 20.5s  folds=1+0
+  citations T-4409ac  PASS REUSE(H-16b2d7 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-ed7b7c  PASS REUSE(H-486444 0.16) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-f6e8d2  PASS REUSE(H-c537ce 0.39) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-979805  PASS REUSE(T-68ba45 0.33) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-0f2880  PASS agent req=9 tools=8 in_tok=67392 36.0s  folds=0+0
+  code T-a39638  PASS agent req=7 tools=6 in_tok=17877 34.5s  folds=0+0
+  code T-63763b  PASS REUSE(H-4c2c00 0.53) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-39924d  PASS agent req=13 tools=12 in_tok=40661 39.2s  folds=0+0
+  tickets T-aeb269  PASS agent req=9 tools=8 in_tok=142431 36.4s  folds=1+0
+  threads T-a3d605  PASS agent req=18 tools=17 in_tok=88128 40.7s  folds=1+0
+  bugs T-b7279b  PASS agent req=13 tools=12 in_tok=250461 40.1s  folds=1+0
+  configs T-ddcf28  PASS agent req=9 tools=8 in_tok=20937 35.5s  folds=0+0
+  configs T-88915f  PASS REUSE(H-e1d3f9 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-ba6f97  PASS agent req=8 tools=7 in_tok=26691 4.5s  folds=0+0
+  code T-6425f7  PASS REUSE(H-bc0de5 0.83) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-adbd49  PASS REUSE(H-07be33 0.84) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-6e2474  PASS REUSE(T-05709f 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  hosts T-e7ccd6  PASS agent req=11 tools=10 in_tok=33740 6.3s  folds=0+0
+  configs T-9ebcf4  PASS agent req=8 tools=7 in_tok=18384 4.4s  folds=0+0
+  citations T-b75ca8  FAIL agent req=14 tools=13 in_tok=331813 40.0s  folds=0+0
+  code T-4bac3d  PASS agent req=8 tools=7 in_tok=26553 4.5s  folds=0+0
+  tickets T-209a4b  PASS agent req=12 tools=11 in_tok=167207 7.7s  folds=1+0
+  tickets T-9cd44e  PASS REUSE(H-2ce382 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-fc2c7e  PASS REUSE(T-e65487 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-78016b  PASS agent req=18 tools=17 in_tok=287407 11.3s  folds=0+4
+  revisions T-79a96b  PASS REUSE(H-4c9d43 0.66) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-e9a747  PASS agent req=15 tools=14 in_tok=148186 8.7s  folds=0+0
+  bugs T-8cd84b  PASS agent req=12 tools=11 in_tok=251625 7.8s  folds=1+0
+  bugs T-a2590b  PASS REUSE(H-1f71b7 0.85) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-3747fb  PASS agent req=8 tools=7 in_tok=27284 4.6s  folds=0+0
+  tickets T-acca64  PASS agent req=8 tools=7 in_tok=26232 4.6s  folds=0+0
+  hosts T-3d7da6  PASS agent req=11 tools=10 in_tok=36918 6.7s  folds=0+0
+[hosts] n=40 accuracy=100.0% reused=16 mean: requests=5.8 tool_calls=5.2 input_tokens=23177 wall=4.9s
+  bugs T-b281d9  PASS agent req=8 tools=7 in_tok=29625 4.6s  folds=0+0
+  tickets T-456ba1  PASS agent req=9 tools=8 in_tok=29808 5.0s  folds=1+0
+  configs T-a28c93  PASS agent req=14 tools=13 in_tok=141862 11.1s  folds=0+0
+  code T-56d811  PASS agent req=10 tools=9 in_tok=31379 5.8s  folds=0+0
+  configs T-e018e4  PASS REUSE(T-602bce 0.95) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-d53425  PASS REUSE(T-596542 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  code T-b1b84a  PASS REUSE(H-7bfcd8 0.78) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-89dfd1  PASS agent req=14 tools=13 in_tok=171617 8.9s  folds=1+0
+  threads T-b7f6ee  PASS REUSE(H-168927 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-9e34dc  PASS agent req=9 tools=8 in_tok=44567 5.1s  folds=0+0
+  bugs T-27278a  PASS REUSE(T-b7279b 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-6f7cbd  PASS agent req=13 tools=12 in_tok=55365 13.7s  folds=0+0
+  tickets T-b28262  PASS agent req=8 tools=7 in_tok=25849 4.8s  folds=0+0
+  tickets T-8bec2c  PASS REUSE(H-5d4900 0.64) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-6e6fa1  PASS agent req=23 tools=22 in_tok=278062 14.0s  folds=0+4
+  revisions T-1d2e91  PASS REUSE(H-28a605 0.16) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-74abbb  PASS agent req=10 tools=9 in_tok=37284 5.9s  folds=0+0
+  code T-1b6a95  PASS agent req=11 tools=10 in_tok=39981 6.2s  folds=0+0
+[code] n=40 accuracy=100.0% reused=16 mean: requests=6.5 tool_calls=5.8 input_tokens=33427 wall=5.2s
+  bugs T-ef4b49  PASS agent req=10 tools=9 in_tok=197537 6.5s  folds=0+0
+  bugs T-eaa2bc  PASS REUSE(H-21c50e 0.84) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-cb6282  PASS agent req=18 tools=17 in_tok=89451 10.5s  folds=0+0
+  citations T-de877e  PASS agent req=13 tools=12 in_tok=282714 8.5s  folds=0+0
+  revisions T-3c0fab  PASS agent req=12 tools=11 in_tok=85713 7.8s  folds=0+0
+  bugs T-b97fa6  PASS agent req=11 tools=10 in_tok=236415 7.4s  folds=0+0
+  tickets T-e08d15  FAIL agent req=18 tools=17 in_tok=101717 13.0s  folds=0+0
+  configs T-4bd198  PASS agent req=16 tools=15 in_tok=87015 11.2s  folds=0+0
+  threads T-fd57ab  PASS agent req=13 tools=12 in_tok=64888 8.3s  folds=0+0
+  threads T-41f767  PASS REUSE(H-73ee1c 0.20) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-a666f3  PASS REUSE(H-af137e 0.16) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-a88be3  FAIL agent req=9 tools=8 in_tok=148314 5.7s  folds=0+0
+  configs T-5f88f6  PASS agent req=10 tools=9 in_tok=57033 14.0s  folds=0+0
+  citations T-505c07  PASS agent req=18 tools=17 in_tok=77167 20.7s  folds=0+0
+  citations T-5adb88  PASS REUSE(H-773c67 0.62) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-7d5a01  PASS REUSE(H-8054c6 0.86) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-602e5f  PASS agent req=13 tools=12 in_tok=52486 15.2s  folds=0+0
+  threads T-4a1546  PASS agent req=13 tools=12 in_tok=81799 13.8s  folds=0+0
+  threads T-26dd29  PASS REUSE(T-066e10 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-7d7283  PASS agent req=9 tools=8 in_tok=148317 14.2s  folds=0+0
+  configs T-5b605d  PASS agent req=10 tools=9 in_tok=33869 5.7s  folds=0+0
+  configs T-42ad9c  PASS REUSE(T-d5fd9a 0.55) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-881d64  PASS agent req=17 tools=16 in_tok=59368 25.0s  folds=0+5
+  revisions T-7ff8c6  PASS REUSE(H-40bece 0.15) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-7aecce  PASS agent req=13 tools=12 in_tok=281677 8.5s  folds=0+0
+  threads T-d7efa3  PASS agent req=13 tools=12 in_tok=136837 8.0s  folds=0+0
+  tickets T-c93af1  PASS agent req=14 tools=13 in_tok=61798 8.8s  folds=2+0
+  tickets T-e0a3e1  PASS REUSE(H-34814c 0.80) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-957574  PASS REUSE(H-671947 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-36c0c9  PASS REUSE(T-879895 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-601478  PASS REUSE(H-7f6870 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  configs T-f2d761  PASS agent req=8 tools=7 in_tok=18578 4.2s  folds=0+0
+  bugs T-666d30  PASS agent req=14 tools=13 in_tok=344117 9.4s  folds=3+0
+  tickets T-7d829b  PASS agent req=8 tools=7 in_tok=25201 4.5s  folds=0+0
+  threads T-e04e98  PASS agent req=13 tools=12 in_tok=63793 7.9s  folds=0+0
+  revisions T-559d6c  PASS agent req=19 tools=18 in_tok=201879 11.9s  folds=0+5
+  bugs T-eff784  PASS agent req=11 tools=10 in_tok=236110 7.4s  folds=0+0
+  tickets T-69368e  PASS agent req=12 tools=11 in_tok=135491 7.2s  folds=0+0
+  citations T-953edd  PASS agent req=15 tools=14 in_tok=252480 13.5s  folds=0+0
+  citations T-d5dac8  PASS REUSE(H-59b8b9 0.61) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-3e445c  PASS agent req=10 tools=9 in_tok=33431 5.8s  folds=0+0
+  revisions T-fcce06  PASS agent req=13 tools=12 in_tok=134740 9.8s  folds=1+0
+  configs T-02f34f  PASS agent req=21 tools=20 in_tok=184292 19.3s  folds=1+0
+[configs] n=40 accuracy=100.0% reused=16 mean: requests=7.5 tool_calls=6.9 input_tokens=46851 wall=6.7s
+  tickets T-7339af  PASS agent req=12 tools=11 in_tok=210291 8.6s  folds=1+0
+  threads T-e06bda  PASS agent req=13 tools=12 in_tok=91797 7.7s  folds=1+0
+  bugs T-fe5340  FAIL agent req=16 tools=15 in_tok=430618 12.2s  folds=0+0
+  bugs T-5c984a  PASS REUSE(T-63ed36 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-de9c18  PASS REUSE(H-7d7c52 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  threads T-060357  PASS agent req=10 tools=9 in_tok=32175 5.8s  folds=0+0
+[threads] n=40 accuracy=97.5% reused=15 mean: requests=8.7 tool_calls=8.1 input_tokens=56042 wall=6.7s
+  citations T-301413  PASS agent req=20 tools=19 in_tok=82964 16.7s  folds=0+0
+  tickets T-c43cb9  PASS agent req=15 tools=14 in_tok=81539 9.8s  folds=1+0
+  bugs T-08239c  PASS agent req=12 tools=11 in_tok=166776 7.6s  folds=0+0
+  revisions T-ad23c0  PASS agent req=19 tools=18 in_tok=110845 12.3s  folds=0+7
+  tickets T-f0e6c2  PASS agent req=9 tools=8 in_tok=32638 5.7s  folds=0+0
+  bugs T-efd5ef  PASS agent req=9 tools=8 in_tok=148315 6.5s  folds=0+0
+  bugs T-8efb84  PASS REUSE(H-f96a07 0.77) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-a7ea12  PASS agent req=18 tools=17 in_tok=116220 14.8s  folds=1+0
+  revisions T-2cacdf  PASS REUSE(H-397a44 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-6253a7  PASS agent req=11 tools=10 in_tok=40192 14.1s  folds=0+0
+  bugs T-044b2b  PASS agent req=9 tools=8 in_tok=149141 14.2s  folds=0+0
+  citations T-1e6ecc  PASS agent req=17 tools=16 in_tok=67605 24.0s  folds=0+0
+  tickets T-9d421c  PASS agent req=9 tools=8 in_tok=31530 5.4s  folds=0+0
+  revisions T-e65494  PASS agent req=17 tools=16 in_tok=158304 12.8s  folds=0+5
+  revisions T-5be970  PASS REUSE(H-bfbca0 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-62b60f  PASS agent req=16 tools=15 in_tok=393015 11.7s  folds=0+0
+  tickets T-06c521  PASS agent req=12 tools=11 in_tok=46201 7.7s  folds=0+0
+  citations T-0528f1  FAIL agent req=17 tools=16 in_tok=354455 11.2s  folds=1+0
+  citations T-c82f17  PASS REUSE(H-16f785 0.83) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-accd0f  PASS agent req=8 tools=7 in_tok=35175 4.3s  folds=0+0
+  bugs T-6c079a  PASS REUSE(H-e22c7d 0.83) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-c6a58e  PASS agent req=10 tools=9 in_tok=38036 6.1s  folds=0+0
+  tickets T-a9fb53  PASS REUSE(T-c43cb9 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-189ba2  PASS agent req=18 tools=17 in_tok=205260 11.3s  folds=0+5
+  revisions T-7d4d3f  PASS REUSE(H-64321c 0.76) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-0fb55a  FAIL agent req=11 tools=10 in_tok=104606 6.8s  folds=0+0
+  bugs T-172932  PASS agent req=9 tools=8 in_tok=148818 6.0s  folds=0+0
+  tickets T-532a00  FAIL agent req=9 tools=8 in_tok=142368 5.8s  folds=0+0
+  bugs T-734823  PASS agent req=9 tools=8 in_tok=148519 5.9s  folds=0+0
+  revisions T-c13287  PASS agent req=19 tools=18 in_tok=109948 12.0s  folds=0+6
+  tickets T-dc8024  PASS agent req=15 tools=14 in_tok=249690 10.0s  folds=1+0
+  tickets T-f6a4f5  PASS REUSE(H-0339bd 0.77) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-2a210a  PASS agent req=15 tools=14 in_tok=61872 16.1s  folds=0+0
+  citations T-02d47e  PASS REUSE(H-f9eadc 0.23) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-5f9b54  PASS agent req=13 tools=12 in_tok=284413 8.8s  folds=0+0
+  revisions T-6ccb52  PASS agent req=11 tools=10 in_tok=93790 7.3s  folds=0+0
+  revisions T-114ecb  PASS REUSE(H-87a970 0.84) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-d84601  PASS REUSE(H-ba901a 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-6150d0  FAIL agent req=9 tools=8 in_tok=125546 5.6s  folds=0+0
+  tickets T-375e96  PASS agent req=16 tools=15 in_tok=88814 10.4s  folds=1+0
+  bugs T-c967b0  FAIL agent req=12 tools=11 in_tok=200554 7.5s  folds=0+0
+  tickets T-25beb8  PASS agent req=9 tools=8 in_tok=31268 5.4s  folds=0+0
+  tickets T-0ab662  PASS REUSE(H-769322 0.75) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-60400a  PASS agent req=11 tools=10 in_tok=163158 7.1s  folds=0+0
+  bugs T-e1faf0  PASS REUSE(T-8d0531 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-49bb04  PASS agent req=22 tools=21 in_tok=255176 14.0s  folds=2+0
+  revisions T-bda07e  PASS REUSE(T-6e6fa1 0.10) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  revisions T-24d676  PASS REUSE(H-286327 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-11a343  FAIL agent req=10 tools=9 in_tok=134155 6.8s  folds=0+0
+  revisions T-1aa10f  PASS agent req=8 tools=7 in_tok=22427 4.6s  folds=0+0
+  revisions T-ff0cbc  PASS REUSE(T-b50c5b 0.83) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+[revisions] n=40 accuracy=90.0% reused=13 mean: requests=10.9 tool_calls=10.2 input_tokens=101256 wall=8.7s
+  citations T-ce93a4  PASS agent req=16 tools=15 in_tok=62869 14.9s  folds=0+0
+  tickets T-7f3cdb  PASS agent req=8 tools=7 in_tok=27191 4.6s  folds=0+0
+  tickets T-f6f237  PASS REUSE(H-e38c47 0.71) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-30e2a0  PASS REUSE(H-b33c00 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-a5fff8  PASS agent req=15 tools=14 in_tok=378537 10.4s  folds=1+0
+  citations T-9c01a7  PASS agent req=14 tools=13 in_tok=52599 10.6s  folds=0+0
+  bugs T-5307e5  PASS agent req=14 tools=13 in_tok=340622 10.7s  folds=0+0
+  tickets T-e01fd5  PASS agent req=19 tools=18 in_tok=110298 12.2s  folds=1+0
+  citations T-9bd203  PASS agent req=11 tools=10 in_tok=36262 10.2s  folds=0+0
+  tickets T-07ab1c  FAIL agent req=8 tools=7 in_tok=109585 5.3s  folds=0+0
+  tickets T-dec940  PASS REUSE(T-69368e 0.75) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-efeb68  PASS REUSE(H-b955c4 0.65) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-42b514  PASS REUSE(H-d90331 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-2230de  PASS agent req=7 tools=6 in_tok=20694 4.0s  folds=0+0
+  tickets T-58d177  PASS REUSE(T-9d421c 0.75) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-704c01  FAIL agent req=15 tools=14 in_tok=373042 10.3s  folds=0+0
+  bugs T-0d1492  FAIL agent req=10 tools=9 in_tok=44915 6.0s  folds=0+0
+  tickets T-5c1bf8  PASS agent req=11 tools=10 in_tok=135361 7.2s  folds=1+0
+  citations T-41a7ee  FAIL agent req=18 tools=17 in_tok=452514 11.9s  folds=5+0
+  citations T-8c1bb3  PASS REUSE(H-70ab9b 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-82d371  PASS agent req=8 tools=7 in_tok=26435 4.9s  folds=0+0
+  tickets T-71e7d2  PASS agent req=8 tools=7 in_tok=32868 4.5s  folds=0+0
+  citations T-d46623  PASS agent req=12 tools=11 in_tok=36620 10.2s  folds=0+0
+  bugs T-2b51a0  PASS agent req=17 tools=16 in_tok=461893 12.2s  folds=0+0
+  tickets T-dd6c39  PASS agent req=8 tools=7 in_tok=108890 5.4s  folds=0+0
+  tickets T-46da16  PASS REUSE(H-88fa3b 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  tickets T-e3ca21  PASS agent req=9 tools=8 in_tok=30592 5.5s  folds=0+0
+  tickets T-d2c754  PASS REUSE(T-7d829b 0.82) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+[tickets] n=70 accuracy=88.6% reused=21 mean: requests=7.4 tool_calls=6.7 input_tokens=50067 wall=5.8s
+  bugs T-10a8c0  FAIL agent req=13 tools=12 in_tok=325837 9.0s  folds=1+0
+  bugs T-8c5b55  PASS REUSE(T-8d0531 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-852fbc  PASS agent req=14 tools=13 in_tok=49810 11.1s  folds=0+0
+  bugs T-453fd0  PASS agent req=16 tools=15 in_tok=418275 11.1s  folds=0+0
+  citations T-24a8e0  PASS agent req=18 tools=17 in_tok=76029 16.0s  folds=0+0
+  bugs T-061e4e  PASS agent req=11 tools=10 in_tok=51638 6.6s  folds=0+0
+  bugs T-0b0aa7  PASS REUSE(H-0c06ff 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  bugs T-06273d  PASS agent req=14 tools=13 in_tok=84194 9.6s  folds=0+0
+  citations T-117423  PASS agent req=14 tools=13 in_tok=55334 14.3s  folds=0+0
+  bugs T-27591a  FAIL agent req=23 tools=22 in_tok=735209 16.6s  folds=0+0
+  bugs T-cde6ad  PASS REUSE(H-0c06ff 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+[bugs] n=60 accuracy=85.0% reused=16 mean: requests=9.1 tool_calls=8.4 input_tokens=172639 wall=7.4s
+  citations T-2dfee9  PASS agent req=17 tools=16 in_tok=409412 13.4s  folds=0+0
+  citations T-43af6d  FAIL agent req=13 tools=12 in_tok=286092 9.2s  folds=0+0
+  citations T-158070  PASS REUSE(H-9ae40b 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-534543  PASS REUSE(H-26388f 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-1aa2a1  PASS agent req=21 tools=20 in_tok=127675 19.4s  folds=0+0
+  citations T-2b05ab  PASS REUSE(H-53ce3a 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-7060e3  PASS agent req=12 tools=11 in_tok=50364 10.8s  folds=0+0
+  citations T-f7cd84  PASS REUSE(T-25850c 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-cf4fee  PASS agent req=16 tools=15 in_tok=100958 13.3s  folds=0+0
+  citations T-d578e7  PASS REUSE(T-de877e 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-0f5c7c  PASS REUSE(H-34ba3b 0.79) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-26af65  PASS REUSE(H-53ce3a 0.19) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-8bcf5f  PASS REUSE(H-9b279b 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-e73d00  PASS REUSE(H-16f785 0.27) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-2a1b55  PASS agent req=16 tools=15 in_tok=85216 14.8s  folds=0+0
+  citations T-c55dc2  PASS agent req=15 tools=14 in_tok=49421 12.1s  folds=0+0
+  citations T-24c0bd  PASS agent req=22 tools=21 in_tok=90830 16.3s  folds=0+0
+  citations T-9752f8  PASS agent req=16 tools=15 in_tok=91212 13.6s  folds=0+0
+  citations T-d02f46  PASS REUSE(H-773c67 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-246d70  FAIL agent req=37 tools=36 in_tok=1143568 26.8s  folds=0+0
+  citations T-7e3985  PASS REUSE(T-5adb88 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+  citations T-499e7c  PASS REUSE(H-c537ce 1.00) req=0 tools=0 in_tok=0 0.0s  folds=0+0
+[citations] n=70 accuracy=85.7% reused=28 mean: requests=9.2 tool_calls=8.6 input_tokens=103244 wall=8.3s

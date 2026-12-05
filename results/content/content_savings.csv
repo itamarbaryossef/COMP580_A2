@@ -1,0 +1,9 @@
+dataset,folds,chars_saved,input_tokens_avoided,run_input_tokens,avoided_pct_of_counterfactual,content_overhead_s,not_regenerated
+tickets,18,36156,41703,5507775,0.75,4.539,0
+bugs,17,403278,422643,20031238,2.07,7.194,0
+citations,16,61012,52878,13444243,0.39,6.164,0
+configs,9,40942,53374,2974105,1.76,2.735,0
+hosts,6,8182,12628,2001517,0.63,2.47,0
+code,6,17651,21676,2052544,1.05,2.83,0
+revisions,108,156496,260472,3994345,6.12,4.45,0
+threads,3,30637,30979,3747195,0.82,3.12,0
