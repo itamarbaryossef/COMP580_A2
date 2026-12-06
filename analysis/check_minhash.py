@@ -8,6 +8,7 @@
     python3 analysis/check_minhash.py   # -> results/minhash_check.json, results/minhash_pairs.csv
 """
 
+import argparse
 import csv
 import itertools
 import json
@@ -41,6 +42,10 @@ def records(dataset):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--results", default=policy.RESULTS_ROOT,
+                        help="results directory to read and write (default: results/)")
+    policy.RESULTS_ROOT = os.path.abspath(parser.parse_args().results)
     hasher, rng = MinHasher(), random.Random(580)
     pairs, sig_times = [], []
     for dataset in policy.DATASETS8:

@@ -485,7 +485,9 @@ def main(argv=None):
                         help="parallel agents: tasks at a time (baseline) or datasets at a time (reuse)")
     parser.add_argument("--data-root", default=DATA_ROOT)
     parser.add_argument("--work-root", default=WORK_ROOT)
-    parser.add_argument("--results", default=RESULTS_ROOT)
+    parser.add_argument("--results", default=RESULTS_ROOT,
+                        help="results directory; finished tasks found here are skipped, so a new "
+                             "directory starts from scratch (default: results/)")
     args = parser.parse_args(argv)
     if args.datasets == ["all8"]:
         args.datasets = DATASETS8

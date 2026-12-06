@@ -64,8 +64,25 @@ All runs go through `policy.py`. Each configuration writes to its own directory:
 | `--workers N` | Number of runs in parallel: tasks when task reuse is off, datasets when it is on (default 4) |
 | `--limit N` | Run only the first N tasks of each dataset |
 | `--threshold T` | Override the automatically calibrated task-level similarity threshold |
+| `--results DIR` | Directory the results are written to (default `results`) |
+| `--work-root DIR` | Directory for the agent's working directories (default `<system temp dir>/comp580-a2-runs`) |
 
 If a run is interrupted, rerun the same command to resume it. Finished tasks are skipped, and tasks that failed with an API error are retried.
+
+### Running from scratch
+
+The repository already contains our results in `results/`, so the commands above skip every task and finish immediately. To run all tasks again, write to a new directory with `--results`. This leaves `results/` unchanged:
+
+```bash
+.venv/bin/python policy.py --datasets all8 --workers 8 --results fresh
+.venv/bin/python policy.py --datasets all8 --task-reuse on --workers 8 --results fresh
+.venv/bin/python policy.py --datasets all8 --content-reuse on --workers 8 --results fresh
+.venv/bin/python policy.py --datasets all8 --task-reuse on --content-reuse on --workers 8 --results fresh
+```
+
+Then pass `--results fresh` to every command in [Reproducing the tables, plots and analyses](#reproducing-the-tables-plots-and-analyses), for example `.venv/bin/python analysis/tables.py --results fresh`.
+
+To start over again, delete `fresh/` or use another directory name. The agent samples at temperature 0.4, so a new run gives numbers close to the reported ones but not identical. A full run of the four configurations makes about 17,000 model requests (about 170M input tokens).
 
 ### Outputs
 
@@ -80,7 +97,7 @@ The agent's working directories are created under `<system temp dir>/comp580-a2-
 
 ## Reproducing the tables, plots and analyses
 
-These scripts only read saved results and make no model calls. Run the baseline before the sweep and replay scripts.
+These scripts only read saved results and make no model calls. Run the baseline before the sweep and replay scripts. By default they use `results/`; add `--results DIR` to use another directory.
 
 ```bash
 # Per-configuration summary         -> results/<config>/summary.csv

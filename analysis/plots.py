@@ -8,6 +8,7 @@
     python3 analysis/plots.py   # -> results/plots/*.png
 """
 
+import argparse
 import csv
 import json
 import os
@@ -54,7 +55,7 @@ def totals(config):
 def save(fig, name):
     fig.savefig(os.path.join(OUT, name))
     plt.close(fig)
-    print("wrote", os.path.join("results", "plots", name))
+    print("wrote", os.path.relpath(os.path.join(OUT, name)))
 
 
 def efficiency_vs_correctness(t):
@@ -154,6 +155,11 @@ def overhead_vs_savings(t):
 
 
 def main():
+    global RESULTS, OUT
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--results", default=RESULTS, help="results directory (default: results/)")
+    RESULTS = os.path.abspath(parser.parse_args().results)
+    OUT = os.path.join(RESULTS, "plots")
     os.makedirs(OUT, exist_ok=True)
     t = {c: totals(c) for c in CONFIGS}
     efficiency_vs_correctness(t)

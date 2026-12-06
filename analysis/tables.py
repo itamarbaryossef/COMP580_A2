@@ -7,6 +7,7 @@ and completion time, each as a total and a per-task mean. Completion time is wal
     python3 analysis/tables.py   # -> results/tables/<config>.csv, .md and .tex
 """
 
+import argparse
 import csv
 import os
 import sys
@@ -95,6 +96,10 @@ def write_latex(path, config, rows):
 
 
 def main():
+    global RESULTS
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--results", default=RESULTS, help="results directory (default: results/)")
+    RESULTS = os.path.abspath(parser.parse_args().results)
     out = os.path.join(RESULTS, "tables")
     os.makedirs(out, exist_ok=True)
     for config in CONFIGS:

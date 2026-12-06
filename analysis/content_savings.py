@@ -56,7 +56,12 @@ def trajectory_savings(transcript, workdir):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="content")
+    parser.add_argument("--results", default=policy.RESULTS_ROOT,
+                        help="results directory of the run (default: results/)")
+    parser.add_argument("--work-root", default=policy.WORK_ROOT,
+                        help="--work-root the run used (default: the policy.py default)")
     args = parser.parse_args()
+    policy.RESULTS_ROOT, policy.WORK_ROOT = os.path.abspath(args.results), os.path.abspath(args.work_root)
     out, rows = os.path.join(policy.RESULTS_ROOT, args.config), []
     for dataset in policy.DATASETS8:
         run_rows = {r["tid"]: r for r in policy.load_rows(os.path.join(out, dataset + ".jsonl"))}

@@ -9,6 +9,7 @@ agent sees the folded outputs and may act differently.
     python3 analysis/content_replay.py   # -> results/content_replay.csv
 """
 
+import argparse
 import csv
 import glob
 import json
@@ -46,6 +47,10 @@ def replay(path, threshold):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--results", default=policy.RESULTS_ROOT,
+                        help="results directory to read and write (default: results/)")
+    policy.RESULTS_ROOT = os.path.abspath(parser.parse_args().results)
     rows = []
     for dataset in policy.DATASETS8:
         paths = sorted(glob.glob(os.path.join(policy.RESULTS_ROOT, "baseline", "transcripts", dataset, "*.jsonl")))

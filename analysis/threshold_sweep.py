@@ -9,6 +9,7 @@ threshold calibrated from history.
     python3 analysis/threshold_sweep.py            # -> results/threshold_sweep.csv
 """
 
+import argparse
 import csv
 import json
 import os
@@ -65,6 +66,10 @@ def replay(dataset, threshold, baseline):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--results", default=policy.RESULTS_ROOT,
+                        help="results directory to read and write (default: results/)")
+    policy.RESULTS_ROOT = os.path.abspath(parser.parse_args().results)
     rows = []
     for dataset in policy.DATASETS8:
         baseline = {r["tid"]: r for r in policy.load_rows(
